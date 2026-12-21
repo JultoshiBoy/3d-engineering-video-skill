@@ -18,7 +18,7 @@ jobs/**/voices/
 jobs/**/segs.txt
 jobs/**/logs_*.txt
 jobs/**/assets/
-jobs/optimum/brand/
+!jobs/optimum/brand/**
 jobs/optimum/ref/
 *.pyc
 .env
