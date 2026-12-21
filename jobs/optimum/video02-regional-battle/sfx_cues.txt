@@ -1,0 +1,131 @@
+   3.85  split
+   4.62  tag
+   6.62  tag
+   7.75  tag
+   7.75  talk blob
+   9.33  whoosh
+   9.53  region blob
+   9.63  region blob
+   9.73  region blob
+   9.83  region blob
+   9.93  region blob
+  12.54  timeline
+  16.95  whoosh
+  17.40  dot
+  17.44  dot
+  17.52  dot
+  17.62  dot
+  17.73  dot
+  17.85  dot
+  17.98  dot
+  18.12  dot
+  18.27  dot
+  18.43  dot
+  18.59  dot
+  18.76  dot
+  18.94  dot
+  19.12  dot
+  19.31  dot
+  19.50  dot
+  19.70  dot
+  19.90  dot
+  20.11  dot
+  20.32  dot
+  20.54  dot
+  20.76  dot
+  20.99  dot
+  21.22  dot
+  21.46  dot
+  21.70  dot
+  22.49  whoosh
+  22.89  turbocard clip
+  27.37  nft tag
+  31.71  card
+  31.76  card
+  31.81  card
+  31.81  count
+  31.86  card
+  31.91  card
+  32.13  card
+  32.18  card
+  32.18  count
+  32.23  card
+  32.28  card
+  32.56  card
+  32.56  count
+  32.61  card
+  32.66  card
+  33.00  count
+  33.05  card
+  33.10  card
+  33.59  count
+  33.69  card
+  34.09  whoosh
+  35.28  check
+  37.67  check
+  39.26  check
+  43.65  one post tag
+  48.61  whoosh
+  50.42  key
+  50.47  key
+  50.52  key
+  50.57  key
+  50.62  key
+  50.67  key
+  50.72  key
+  50.77  key
+  50.82  key
+  50.87  key
+  50.92  key
+  50.97  key
+  51.02  key
+  51.07  key
+  51.12  key
+  51.17  key
+  51.22  key
+  51.27  key
+  51.32  key
+  51.37  key
+  51.42  key
+  51.47  key
+  53.08  key
+  53.13  key
+  53.18  key
+  53.23  key
+  53.28  key
+  53.33  key
+  53.38  key
+  53.43  key
+  53.48  key
+  53.53  key
+  53.58  key
+  53.63  key
+  54.89  whoosh
+  57.91  event 33
+  61.16  whoosh
+  61.71  zoom HUD
+  67.50  whoosh
+  67.74  step
+  74.07  step
+  76.05  step
+  77.14  whoosh
+  82.55  tee
+  82.65  tee
+  82.75  tee
+  83.36  whoosh
+  83.46  sphere
+  86.14  tag
+  86.44  strike
+  86.83  tag
+  87.13  strike
+  87.68  tag
+  87.98  strike
+  88.84  tag
+  89.14  strike
+  90.86  whoosh
+  90.96  calendar
+  94.14  whoosh
+  94.54  defiant
+  98.73  cofounder tag
+ 110.92  whoosh
+ 116.91  rise

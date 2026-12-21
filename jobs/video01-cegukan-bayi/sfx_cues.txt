@@ -1,0 +1,92 @@
+  0.00  intro riser
+  1.24  tag pop CEG1
+  1.29  hiccup
+  1.29  shockwave
+  1.31  hik burst
+  1.92  hiccup
+  1.92  shockwave
+  1.94  hik burst
+  3.71  hiccup
+  3.71  shockwave
+  3.73  hik burst
+  4.28  camera move
+  6.85  tag pop PARU
+  8.11  tag pop DIA
+ 11.47  arrow down
+ 12.72  calm airflow
+ 14.97  camera move
+ 17.20  tag pop SENTAK4
+ 17.25  hiccup
+ 17.25  shockwave
+ 18.73  camera move
+ 18.98  tag pop UDARA5
+ 19.35  air sucked in
+ 20.83  camera move
+ 21.47  tag pop PITA
+ 22.06  vocal cords shut
+ 27.87  big HIK
+ 28.07  camera move
+ 28.75  question boing
+ 30.79  camera move
+ 31.48  suckle
+ 31.59  gulp
+ 32.11  tag pop LAMB
+ 34.72  swallowed air
+ 34.72  tag pop UDARA9
+ 37.86  arrow up
+ 40.48  hiccup
+ 40.48  shockwave
+ 41.13  camera move
+ 41.43  hiccup
+ 41.43  shockwave
+ 41.45  hik burst
+ 43.84  womb ambience
+ 44.04  tag pop RAHIM
+ 44.04  womb heartbeat
+ 46.25  hiccup
+ 46.25  shockwave
+ 46.25  tag pop SEMBILAN
+ 46.27  hik burst
+ 47.16  camera move
+ 49.26  hiccup
+ 49.26  shockwave
+ 49.28  hik burst
+ 49.36  brain glow
+ 50.32  tag pop OTAK
+ 50.72  nerve sparks
+ 51.92  hiccup
+ 51.92  shockwave
+ 51.94  hik burst
+ 52.07  brain glow
+ 52.15  brain glow
+ 53.29  camera move
+ 54.49  hiccup
+ 54.49  shockwave
+ 54.51  hik burst
+ 55.21  tip chime SENDAWA
+ 55.23  burp
+ 55.23  burp bubbles
+ 56.33  tip chime JEDA
+ 57.40  tip chime TUNGGU
+ 58.73  camera move
+ 59.72  thread pop
+ 61.50  X stamp
+ 61.55  MITOS buzzer
+ 61.67  thread falls
+ 61.98  camera move
+ 62.12  thread lands
+ 65.55  warning tag
+ 67.01  warning tag
+ 67.89  ke dokter ding
+ 67.97  medical cross pop
+ 68.04  camera move
+ 69.33  hiccup
+ 69.33  hik tag
+ 69.33  shockwave
+ 70.40  check ding
+ 72.89  hiccup
+ 72.89  shockwave
+ 72.91  hik burst
+ 73.44  smile twinkle
+ 73.60  closing chime
+ 73.94  wave

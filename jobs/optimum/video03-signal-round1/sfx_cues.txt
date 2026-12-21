@@ -1,0 +1,193 @@
+   4.04  card
+   4.14  tag
+   6.33  card
+   6.43  tag
+   8.95  card
+   9.05  tag
+  11.91  whoosh
+  12.13  blob
+  12.46  impact
+  12.53  early access
+  19.30  node
+  20.11  node
+  20.21  arrow
+  20.24  impact
+  21.94  whoosh
+  22.11  hub
+  27.48  tile
+  27.71  impact
+  28.52  tile
+  28.75  impact
+  31.26  tile
+  32.84  whoosh
+  36.18  toggle
+  38.89  impact
+  38.91  signal arrives
+  39.36  public arrives
+  41.51  signal arrives
+  41.96  public arrives
+  44.11  signal arrives
+  44.13  ring
+  44.56  public arrives
+  45.66  impact
+  46.71  signal arrives
+  47.16  public arrives
+  49.31  signal arrives
+  49.76  public arrives
+  49.87  pin
+  50.42  pin
+  51.53  whoosh
+  51.91  signal arrives
+  52.05  block
+  52.36  public arrives
+  52.67  block
+  53.28  block
+  53.89  block
+  54.51  block
+  55.12  block
+  55.73  block
+  56.35  block
+  56.96  block
+  57.57  block
+  58.19  block
+  58.49  impact
+  58.51  signal arrives
+  58.80  block
+  58.86  official arrives
+  59.41  block
+  60.03  block
+  60.64  block
+  61.11  signal arrives
+  61.25  block
+  61.46  official arrives
+  61.87  block
+  62.48  block
+  62.80  pin
+  63.09  block
+  63.71  block
+  63.71  signal arrives
+  64.06  official arrives
+  64.32  block
+  64.93  block
+  65.02  pin soon
+  65.55  block
+  66.16  block
+  66.31  signal arrives
+  66.66  official arrives
+  66.88  whoosh
+  67.05  $1 card
+  67.23  impact
+  71.09  pricing page
+  73.37  push in
+  74.10  impact
+  75.95  plan pill
+  76.03  plan pill
+  76.11  plan pill
+  80.27  50% lower
+  80.35  impact
+  82.41  lower
+  83.88  lower
+  84.78  whoosh
+  87.12  key
+  87.16  key
+  87.19  key
+  87.23  key
+  87.26  key
+  87.30  key
+  87.33  key
+  87.37  key
+  87.40  key
+  87.44  key
+  87.47  key
+  87.51  key
+  87.54  key
+  87.58  key
+  87.61  key
+  87.65  key
+  87.68  key
+  87.72  key
+  87.75  key
+  87.79  key
+  87.82  key
+  87.86  key
+  90.50  key
+  90.53  key
+  90.56  key
+  90.60  key
+  90.64  key
+  90.67  key
+  90.70  key
+  90.74  key
+  90.78  key
+  90.81  key
+  90.84  key
+  90.88  key
+  90.92  key
+  90.95  key
+  90.98  key
+  91.02  key
+  91.06  key
+  91.09  key
+  91.12  key
+  91.16  key
+  91.20  key
+  91.23  key
+  93.52  institutional card
+ 100.31  whoosh
+ 100.58  region blob
+ 100.66  region blob
+ 100.74  region blob
+ 100.82  region blob
+ 100.90  region blob
+ 103.46  stamp
+ 103.56  impact
+ 103.56  stamp impact
+ 104.70  whoosh
+ 105.05  rank
+ 105.18  impact
+ 106.97  rank
+ 108.97  rank
+ 110.22  rank
+ 110.35  impact
+ 112.38  rank
+ 113.63  whoosh
+ 113.85  turbocard clip
+ 118.61  raffle tag
+ 118.69  impact
+ 120.44  whoosh
+ 122.82  day
+ 123.00  day
+ 123.18  day
+ 123.36  day
+ 123.54  day
+ 123.72  day
+ 123.90  day
+ 124.09  day
+ 124.50  impact
+ 125.39  bars rise
+ 129.49  whoosh
+ 129.81  game card
+ 132.94  event tag
+ 135.81  impact winners
+ 136.35  whoosh
+ 136.67  podium block
+ 136.77  podium block
+ 136.87  podium block
+ 141.53  tee
+ 141.63  tee
+ 141.73  tee
+ 142.63  name
+ 142.66  impact name
+ 145.08  name
+ 145.11  impact name
+ 147.10  name
+ 147.13  impact name
+ 148.92  whoosh
+ 149.14  dm card
+ 150.52  bubble
+ 150.77  bubble
+ 151.02  bubble
+ 156.32  check
+ 158.02  check
+ 159.44  whoosh
+ 167.22  rise

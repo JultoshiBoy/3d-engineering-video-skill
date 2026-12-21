@@ -1,0 +1,266 @@
+{
+ "dur": 119.66,
+ "speed": 1.0,
+ "scenes": [
+  {
+   "id": "S01",
+   "t0": 0.9,
+   "t1": 9.081,
+   "chunks": [
+    {
+     "t0": 0.9,
+     "t1": 3.435,
+     "text": "Three things from Optimum this week.",
+     "spoken": "Three things from Optimum this week."
+    },
+    {
+     "t0": 3.755,
+     "t1": 9.081,
+     "text": "A battle for every region, a game just for Indonesia, and a talk worth watching.",
+     "spoken": "A battle for every region, a game just for Indonesia, and a talk worth watching."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "t0": 9.731,
+   "t1": 16.697,
+   "chunks": [
+    {
+     "t0": 9.731,
+     "t1": 12.224,
+     "text": "First, the Optimum Regional Battle.",
+     "spoken": "First, the Optimum Regional Battle."
+    },
+    {
+     "t0": 12.544,
+     "t1": 16.697,
+     "text": "Round one runs from 30 November to 7 December.",
+     "spoken": "Round one runs from November thirtieth to December seventh."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "t0": 17.347,
+   "t1": 22.238,
+   "chunks": [
+    {
+     "t0": 17.347,
+     "t1": 22.238,
+     "text": "Five regions compete, and every message counts, general chat included.",
+     "spoken": "Five regions compete, and every message counts, general chat included."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "t0": 22.888,
+   "t1": 33.841,
+   "chunks": [
+    {
+     "t0": 22.888,
+     "t1": 26.261,
+     "text": "The top five regions share 15 TurboCards.",
+     "spoken": "The top five regions share fifteen TurboCards."
+    },
+    {
+     "t0": 26.581,
+     "t1": 31.261,
+     "text": "These are NFTs that celebrate the mainnet launch of mump2p.",
+     "spoken": "These are NFTs that celebrate the mainnet launch of mump2p."
+    },
+    {
+     "t0": 31.581,
+     "t1": 33.841,
+     "text": "5, 4, 3, 2 and 1.",
+     "spoken": "Five, four, three, two, and one."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "t0": 34.491,
+   "t1": 48.358,
+   "chunks": [
+    {
+     "t0": 34.491,
+     "t1": 38.593,
+     "text": "To join, be active in your region, and hold the Observer role.",
+     "spoken": "To join, be active in your region, and hold the Observer role."
+    },
+    {
+     "t0": 38.913,
+     "t1": 43.334,
+     "text": "Then post about the battle or about Optimum in #community-tweets.",
+     "spoken": "Then post about the battle or about Optimum in community tweets."
+    },
+    {
+     "t0": 43.654,
+     "t1": 48.358,
+     "text": "One post is enough for round one, and you can post again in round two.",
+     "spoken": "One post is enough for round one, and you can post again in round two."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "t0": 49.008,
+   "t1": 54.638,
+   "chunks": [
+    {
+     "t0": 49.008,
+     "t1": 54.638,
+     "text": "Tag your post with #optimumregionalbattle or #optimumtech.",
+     "spoken": "Tag your post with hashtag optimum regional battle, or hashtag optimum tech."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "t0": 55.288,
+   "t1": 60.909,
+   "chunks": [
+    {
+     "t0": 55.288,
+     "t1": 57.587,
+     "text": "Second, for Indonesia only.",
+     "spoken": "Second, for Indonesia only."
+    },
+    {
+     "t0": 57.907,
+     "t1": 60.909,
+     "text": "Event #33: Santa's Block Delivery.",
+     "spoken": "Event thirty three, Santa's Block Delivery."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "t0": 61.559,
+   "t1": 67.245,
+   "chunks": [
+    {
+     "t0": 61.559,
+     "t1": 67.245,
+     "text": "It's a mump2p-themed game, running 1 to 7 December.",
+     "spoken": "It is a mump2p themed game, and it runs from December first to December seventh."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "t0": 67.895,
+   "t1": 76.886,
+   "chunks": [
+    {
+     "t0": 67.895,
+     "t1": 71.638,
+     "text": "Open optimum-xmas.pages.dev",
+     "spoken": "Open optimum dash xmas dot pages dot dev."
+    },
+    {
+     "t0": 71.958,
+     "t1": 76.886,
+     "text": "Join the village with your exact Discord username, and choose Indonesia.",
+     "spoken": "Join the village with your exact Discord username, and choose Indonesia."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "t0": 77.536,
+   "t1": 83.11,
+   "chunks": [
+    {
+     "t0": 77.536,
+     "t1": 83.11,
+     "text": "The top 3 scores on the Indonesian leaderboard each win an Optimum T-shirt.",
+     "spoken": "The top three scores on the Indonesian leaderboard each win an Optimum T-shirt."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "t0": 83.76,
+   "t1": 90.611,
+   "chunks": [
+    {
+     "t0": 83.76,
+     "t1": 85.584,
+     "text": "One account, one player.",
+     "spoken": "One account, one player."
+    },
+    {
+     "t0": 85.904,
+     "t1": 90.611,
+     "text": "No bots, no cheats, no AI agents, and no one playing for you.",
+     "spoken": "No bots, no cheats, no AI agents, and no one playing for you."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "t0": 91.261,
+   "t1": 93.888,
+   "chunks": [
+    {
+     "t0": 91.261,
+     "t1": 93.888,
+     "text": "Winners are announced on 10 December.",
+     "spoken": "Winners are announced on December tenth."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "t0": 94.538,
+   "t1": 110.672,
+   "chunks": [
+    {
+     "t0": 94.538,
+     "t1": 96.519,
+     "text": "Third, a talk worth watching.",
+     "spoken": "Third, a talk worth watching."
+    },
+    {
+     "t0": 96.839,
+     "t1": 102.505,
+     "text": "On 3 December, Optimum co-founder Prof. Muriel M\u00e9dard joined The Defiant.",
+     "spoken": "On December third, Optimum co-founder Professor Muriel M\u00e9dard joined The Defiant."
+    },
+    {
+     "t0": 102.825,
+     "t1": 105.892,
+     "text": "The question: could quantum computing break crypto?",
+     "spoken": "The question: could quantum computing break crypto?"
+    },
+    {
+     "t0": 106.212,
+     "t1": 110.672,
+     "text": "Find the episode on The Defiant's X account: @DefiantNews.",
+     "spoken": "Find the episode on The Defiant's X account, at Defiant News."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "t0": 111.322,
+   "t1": 117.46,
+   "chunks": [
+    {
+     "t0": 111.322,
+     "t1": 113.944,
+     "text": "Every message counts. Every block counts.",
+     "spoken": "Every message counts. Every block counts."
+    },
+    {
+     "t0": 114.264,
+     "t1": 117.46,
+     "text": "Bring your region, and your high score, to the top.",
+     "spoken": "Bring your region, and your high score, to the top."
+    }
+   ]
+  }
+ ]
+}

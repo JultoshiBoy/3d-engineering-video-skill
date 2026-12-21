@@ -1,0 +1,25 @@
+"""script.py - the approved narration (user OK'd 4 Dec 2026), split into caption chunks.
+Each scene: id, list of (spoken text, caption text). One chunk = one caption box on screen = one Kokoro utterance."""
+SCENES = [
+ ('S01', [("Two ways to show up for Optimum this week.", None),
+          ("One for every region, and one just for Indonesia.", None)]),
+ ('S02', [("First, the Optimum Regional Battle.", None),
+          ("Round one runs from November thirtieth to December seventh.", "Round one runs from 30 November to 7 December.")]),
+ ('S03', [("Five regions compete, and every message counts, general chat included.", None)]),
+ ('S04', [("The top five regions share fifteen TurboCards.", "The top five regions share 15 TurboCards."),
+          ("Five, four, three, two, and one.", "5, 4, 3, 2 and 1.")]),
+ ('S05', [("To join, be active in your region, and hold the Observer role.", None),
+          ("Then post two tweets in community tweets, about the battle or about Optimum.", "Then post two tweets in #community-tweets, about the battle or about Optimum.")]),
+ ('S06', [("Tag them with hashtag optimum regional battle, or hashtag optimum tech.", "Tag them with #optimumregionalbattle or #optimumtech.")]),
+ ('S07', [("Second, for Indonesia only.", None),
+          ("Event thirty three, Santa's Block Delivery.", "Event #33: Santa's Block Delivery.")]),
+ ('S08', [("It is a mump2p themed game, and it runs from December first to December seventh.", "It's a mump2p-themed game, running 1 to 7 December.")]),
+ ('S09', [("Open optimum dash xmas dot pages dot dev.", "Open optimum-xmas.pages.dev"),
+          ("Join the village with your exact Discord username, and choose Indonesia.", None)]),
+ ('S10', [("The top three scores on the Indonesian leaderboard each win an Optimum T-shirt.", "The top 3 scores on the Indonesian leaderboard each win an Optimum T-shirt.")]),
+ ('S11', [("One account, one player.", None),
+          ("No bots, no cheats, no AI agents, and no one playing for you.", None)]),
+ ('S12', [("Winners are announced on December tenth.", "Winners are announced on 10 December.")]),
+ ('S13', [("Every message counts. Every block counts.", None),
+          ("Bring your region, and your high score, to the top.", None)]),
+]

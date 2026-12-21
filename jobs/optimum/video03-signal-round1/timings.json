@@ -1,0 +1,345 @@
+{
+ "dur": 170.295,
+ "speed": 1.0,
+ "scenes": [
+  {
+   "id": "S01",
+   "t0": 0.9,
+   "t1": 11.73,
+   "chunks": [
+    {
+     "t0": 0.9,
+     "t1": 3.43,
+     "text": "Three updates from Optimum this week.",
+     "spoken": "Three updates from Optimum this week."
+    },
+    {
+     "t0": 3.75,
+     "t1": 11.73,
+     "text": "A new product for traders, Regional Battle Round 1 results, and the Indonesian Event #33 winners.",
+     "spoken": "A new product for traders, the round one results of the regional battle, and the winners of Indonesian event thirty three."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "t0": 12.38,
+   "t1": 21.76,
+   "chunks": [
+    {
+     "t0": 12.38,
+     "t1": 16.279,
+     "text": "First, Optimum Signal is now open for early access.",
+     "spoken": "First, Optimum Signal is now open for early access."
+    },
+    {
+     "t0": 16.599,
+     "t1": 21.76,
+     "text": "The speed advantage Optimum brings to validators now comes to traders.",
+     "spoken": "The speed advantage Optimum brings to validators now comes to traders."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "t0": 22.41,
+   "t1": 32.659,
+   "chunks": [
+    {
+     "t0": 22.41,
+     "t1": 26.612,
+     "text": "Signal delivers faster market data feeds from top venues.",
+     "spoken": "Signal delivers faster market data feeds from top venues."
+    },
+    {
+     "t0": 26.932,
+     "t1": 32.659,
+     "text": "Feeds for Hyperliquid and Robinhood Chain are available today, with more venues to come.",
+     "spoken": "Feeds for Hyperliquid and Robinhood Chain are available today, with more venues to come."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "t0": 33.309,
+   "t1": 51.354,
+   "chunks": [
+    {
+     "t0": 33.309,
+     "t1": 37.493,
+     "text": "The Hyperliquid feed offers top of book and full book options.",
+     "spoken": "The Hyperliquid feed offers top of book and full book options."
+    },
+    {
+     "t0": 37.813,
+     "t1": 43.812,
+     "text": "It delivers trades 90\u2013110 ms faster than the public API.",
+     "spoken": "It delivers trades ninety to one hundred and ten milliseconds faster than the public API."
+    },
+    {
+     "t0": 44.132,
+     "t1": 48.268,
+     "text": "99.86% of trades arrive first.",
+     "spoken": "Ninety nine point eight six percent of trades arrive first."
+    },
+    {
+     "t0": 48.588,
+     "t1": 51.354,
+     "text": "Endpoints are in Tokyo and the US.",
+     "spoken": "Endpoints are in Tokyo and the US."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "t0": 52.004,
+   "t1": 66.704,
+   "chunks": [
+    {
+     "t0": 52.004,
+     "t1": 57.087,
+     "text": "The Robinhood Chain feed gives you transactions as the sequencer orders them.",
+     "spoken": "The Robinhood Chain feed gives you transactions as the sequencer orders them."
+    },
+    {
+     "t0": 57.407,
+     "t1": 61.07,
+     "text": "It beats the official feed by 37 ms.",
+     "spoken": "It beats the official feed by thirty seven milliseconds."
+    },
+    {
+     "t0": 61.39,
+     "t1": 66.704,
+     "text": "The endpoint is in Tokyo, and a US endpoint in Ohio is coming soon.",
+     "spoken": "The endpoint is in Tokyo, and a US endpoint in Ohio is coming soon."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "t0": 67.354,
+   "t1": 84.604,
+   "chunks": [
+    {
+     "t0": 67.354,
+     "t1": 70.975,
+     "text": "Each feed has a $1 trial for 24 hours.",
+     "spoken": "Each feed has a one dollar trial for twenty four hours."
+    },
+    {
+     "t0": 71.295,
+     "t1": 77.933,
+     "text": "After that, weekly plans start at $168, with daily and monthly options too.",
+     "spoken": "After that, weekly plans start at one hundred and sixty eight dollars, with daily and monthly options too."
+    },
+    {
+     "t0": 78.253,
+     "t1": 81.75,
+     "text": "At rates around 50% below the competition.",
+     "spoken": "At rates around fifty percent below the competition."
+    },
+    {
+     "t0": 82.07,
+     "t1": 84.604,
+     "text": "Lower latency, at lower prices.",
+     "spoken": "Lower latency, at lower prices."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "t0": 85.254,
+   "t1": 100.125,
+   "chunks": [
+    {
+     "t0": 85.254,
+     "t1": 90.175,
+     "text": "Sign up self-serve at getoptimum.xyz/traders",
+     "spoken": "Sign up self serve at get optimum dot x y z slash traders."
+    },
+    {
+     "t0": 90.495,
+     "t1": 93.298,
+     "text": "Pricing details: getoptimum.xyz/pricing",
+     "spoken": "Pricing details are on the pricing page."
+    },
+    {
+     "t0": 93.618,
+     "t1": 100.125,
+     "text": "Institutional desks and trading platforms can request an extended trial from the traders page.",
+     "spoken": "Institutional desks and trading platforms can request an extended trial from the traders page."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "t0": 100.775,
+   "t1": 104.517,
+   "chunks": [
+    {
+     "t0": 100.775,
+     "t1": 104.517,
+     "text": "Second, the regional battle round one results are in.",
+     "spoken": "Second, the regional battle round one results are in."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "t0": 105.167,
+   "t1": 113.446,
+   "chunks": [
+    {
+     "t0": 105.167,
+     "t1": 106.766,
+     "text": "Turkish took first place.",
+     "spoken": "Turkish took first place."
+    },
+    {
+     "t0": 107.086,
+     "t1": 110.02,
+     "text": "Nigerian came second, and Hindi third.",
+     "spoken": "Nigerian came second, and Hindi third."
+    },
+    {
+     "t0": 110.34,
+     "t1": 113.446,
+     "text": "Indonesian finished fourth, and General fifth.",
+     "spoken": "Indonesian finished fourth, and General fifth."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "t0": 114.096,
+   "t1": 120.257,
+   "chunks": [
+    {
+     "t0": 114.096,
+     "t1": 116.157,
+     "text": "The battle isn't over yet.",
+     "spoken": "The battle isn't over yet."
+    },
+    {
+     "t0": 116.477,
+     "t1": 120.257,
+     "text": "The 15 TurboCards will be raffled after Round 2.",
+     "spoken": "The fifteen TurboCards will be raffled after round two."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "t0": 120.907,
+   "t1": 129.313,
+   "chunks": [
+    {
+     "t0": 120.907,
+     "t1": 125.068,
+     "text": "Round 2 runs from 14 to 21 December.",
+     "spoken": "Round two runs from December fourteenth to the twenty first."
+    },
+    {
+     "t0": 125.388,
+     "t1": 129.313,
+     "text": "Every region gets another chance to climb the leaderboard.",
+     "spoken": "Every region gets another chance to climb the leaderboard."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "t0": 129.963,
+   "t1": 136.171,
+   "chunks": [
+    {
+     "t0": 129.963,
+     "t1": 131.664,
+     "text": "Third, for Indonesia.",
+     "spoken": "Third, for Indonesia."
+    },
+    {
+     "t0": 131.984,
+     "t1": 136.171,
+     "text": "The winners of Event #33, Santa's Block Delivery, are in.",
+     "spoken": "The winners of event thirty three, Santa's Block Delivery, are in."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "t0": 136.821,
+   "t1": 148.74,
+   "chunks": [
+    {
+     "t0": 136.821,
+     "t1": 142.056,
+     "text": "After leaderboard verification, the top three each take home an Optimum T-shirt.",
+     "spoken": "After leaderboard verification, the top three each take home an Optimum T-shirt."
+    },
+    {
+     "t0": 142.376,
+     "t1": 144.51,
+     "text": "1st place: Rainzrt",
+     "spoken": "First place, Rainz R T."
+    },
+    {
+     "t0": 144.83,
+     "t1": 146.528,
+     "text": "2nd: Yukari_inc",
+     "spoken": "Second, Yukari ink."
+    },
+    {
+     "t0": 146.848,
+     "t1": 148.74,
+     "text": "3rd: kanggalon12",
+     "spoken": "And third, kanggalon twelve."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "t0": 149.39,
+   "t1": 159.258,
+   "chunks": [
+    {
+     "t0": 149.39,
+     "t1": 154.746,
+     "text": "Winners, send a direct message to our moderator, CryptoSundayz, on Discord.",
+     "spoken": "Winners, send a direct message to our moderator, Crypto Sundays, on Discord."
+    },
+    {
+     "t0": 155.066,
+     "t1": 159.258,
+     "text": "The moderator will verify your details and send your prize.",
+     "spoken": "The moderator will verify your details and send your prize."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "t0": 159.908,
+   "t1": 168.095,
+   "chunks": [
+    {
+     "t0": 159.908,
+     "t1": 162.92,
+     "text": "Thank you to everyone who showed up for their region.",
+     "spoken": "Thank you to everyone who showed up for their region."
+    },
+    {
+     "t0": 163.24,
+     "t1": 165.787,
+     "text": "Rally your community for round two.",
+     "spoken": "Rally your community for round two."
+    },
+    {
+     "t0": 166.107,
+     "t1": 168.095,
+     "text": "May the strongest region win.",
+     "spoken": "May the strongest region win."
+    }
+   ]
+  }
+ ]
+}

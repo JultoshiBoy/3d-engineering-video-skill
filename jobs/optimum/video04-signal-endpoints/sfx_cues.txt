@@ -1,0 +1,216 @@
+   3.70  card
+   3.80  tag
+   6.43  card
+   6.53  tag
+   7.43  card
+   7.53  tag
+   9.23  card
+   9.33  tag
+  12.23  card
+  12.33  tag
+  14.31  whoosh
+  14.83  clip
+  17.45  pill
+  17.50  impact pill
+  18.99  pill
+  19.04  impact pill
+  21.82  tag
+  24.51  whoosh
+  28.90  card
+  29.22  impact NEW
+  29.30  count
+  33.59  count rh
+  35.06  card
+  35.38  impact NEW
+  35.46  count
+  39.36  count rh
+  40.91  card
+  41.30  count
+  43.53  card
+  43.93  count
+  47.31  whoosh
+  47.73  ring
+  47.78  badge
+  50.14  badge move
+  50.44  tag
+  56.12  lock
+  56.17  impact lock
+  60.22  perks
+  60.78  whoosh
+  61.20  calendar
+  66.93  slide
+  67.43  impact new date
+  67.63  extended
+  68.98  strike
+  72.67  key
+  72.71  key
+  72.74  key
+  72.78  key
+  72.81  key
+  72.85  key
+  72.88  key
+  72.92  key
+  72.95  key
+  72.99  key
+  73.02  key
+  73.06  key
+  73.09  key
+  73.13  key
+  73.16  key
+  73.20  key
+  73.23  key
+  73.27  key
+  73.30  key
+  73.34  key
+  73.37  key
+  73.41  key
+  76.85  whoosh
+  80.69  impact pfp
+  80.74  ring
+  81.09  role
+  84.17  impact pfp
+  84.22  ring
+  84.57  role
+  88.79  whoosh
+  89.21  profile
+  91.67  bubble
+  92.87  impact reach
+  94.09  whoosh
+  94.51  calendar
+  97.17  impact today
+  99.15  clip
+ 103.65  card
+ 103.90  count
+ 104.07  card
+ 104.32  count
+ 104.49  card
+ 104.74  count
+ 104.99  card
+ 105.24  count
+ 105.63  card
+ 105.88  count
+ 106.21  whoosh
+ 107.60  check
+ 107.63  impact check
+ 109.99  check
+ 110.02  impact check
+ 111.23  check
+ 111.26  impact check
+ 115.95  key
+ 116.00  key
+ 116.04  key
+ 116.09  key
+ 116.13  key
+ 116.18  key
+ 116.22  key
+ 116.27  key
+ 116.31  key
+ 116.36  key
+ 116.40  key
+ 116.45  key
+ 116.49  key
+ 116.54  key
+ 116.58  key
+ 116.63  key
+ 116.67  key
+ 116.72  key
+ 116.76  key
+ 116.81  key
+ 116.85  key
+ 116.90  key
+ 118.67  key
+ 118.71  key
+ 118.76  key
+ 118.80  key
+ 118.85  key
+ 118.89  key
+ 118.94  key
+ 118.98  key
+ 119.03  key
+ 119.07  key
+ 119.12  key
+ 119.16  key
+ 120.44  whoosh
+ 120.91  event card
+ 121.16  sheen
+ 126.53  calendar
+ 126.63  impact date
+ 129.26  time
+ 132.74  discord
+ 133.49  whoosh
+ 134.01  timer
+ 134.21  bomb hop
+ 134.71  bomb hop
+ 135.01  timer
+ 135.21  bomb hop
+ 135.71  bomb hop
+ 136.01  timer
+ 136.21  bomb hop
+ 136.71  bomb hop
+ 137.01  timer
+ 137.21  bomb hop
+ 137.71  bomb hop
+ 138.01  timer
+ 138.21  bomb hop
+ 138.71  bomb hop
+ 139.01  timer
+ 139.03  bomb hop
+ 139.35  bomb hop
+ 139.67  bomb hop
+ 139.99  bomb hop
+ 140.01  timer
+ 140.31  bomb hop
+ 140.63  bomb hop
+ 140.95  bomb hop
+ 141.01  timer
+ 141.27  bomb hop
+ 141.59  bomb hop
+ 141.91  bomb hop
+ 142.01  BOOM
+ 142.01  boom noise
+ 142.29  maps
+ 143.59  lock
+ 143.69  secret
+ 145.11  tag
+ 147.07  whoosh
+ 147.39  pfp frame
+ 147.54  pfp frame
+ 147.69  pfp frame
+ 147.99  raffle tick
+ 148.13  raffle tick
+ 148.28  raffle tick
+ 148.42  raffle tick
+ 148.56  raffle tick
+ 148.70  raffle tick
+ 148.85  raffle tick
+ 148.99  raffle tick
+ 149.13  raffle tick
+ 149.22  impact raffle
+ 149.28  raffle tick
+ 149.42  raffle tick
+ 149.56  raffle tick
+ 149.70  raffle tick
+ 149.85  raffle tick
+ 149.99  raffle tick
+ 150.13  raffle tick
+ 150.28  raffle tick
+ 150.42  raffle tick
+ 150.56  raffle tick
+ 150.70  raffle tick
+ 150.85  raffle tick
+ 150.99  raffle tick
+ 151.13  raffle tick
+ 151.28  raffle tick
+ 152.10  friend
+ 152.18  friend
+ 152.26  friend
+ 152.34  friend
+ 152.42  friend
+ 152.50  friend
+ 154.76  whoosh
+ 155.13  chip
+ 156.03  chip
+ 157.62  chip
+ 158.94  chip
+ 161.72  rise
+ 162.07  impact date

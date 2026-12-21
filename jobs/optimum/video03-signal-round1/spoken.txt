@@ -1,0 +1,12 @@
+Two updates from Optimum this week. A new product for traders, and the round one results of the regional battle.
+First, Optimum Signal is now open for early access. The speed advantage Optimum brings to validators now comes to traders.
+Signal delivers faster market data feeds from top venues. Feeds for Hyperliquid and Robinhood Chain are available today, with more venues to come.
+The Hyperliquid feed offers top of book and full book options. It delivers trades ninety to one hundred ten milliseconds faster than the public API, with endpoints in Tokyo and the US.
+The Robinhood Chain feed gives you transactions as the sequencer orders them. It beats the official feed by thirty-seven milliseconds. The endpoint is in Tokyo, and a US endpoint is coming soon.
+Each feed has a one dollar trial for twenty-four hours. Then choose daily, weekly, or monthly, at rates around fifty percent below the competition. Lower latency, at lower prices.
+Sign up self serve at get optimum dot x y z slash traders. Pricing details are on the pricing page. Institutional desks and trading platforms can request an extended trial from the traders page.
+Second, the regional battle round one results are in.
+Turkish took first place. Nigerian came second, and Hindi third. Indonesian finished fourth, and General fifth.
+The battle isn't over yet. The fifteen TurboCards will be raffled after round two.
+Round two runs from December fourteenth to the twenty-first. Every region gets another chance to climb the leaderboard.
+Thank you to everyone who showed up for their region. Rally your community for round two. May the strongest region win.

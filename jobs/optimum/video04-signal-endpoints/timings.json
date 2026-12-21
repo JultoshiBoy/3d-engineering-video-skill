@@ -1,0 +1,295 @@
+{
+ "dur": 165.006,
+ "speed": 1.0,
+ "scenes": [
+  {
+   "id": "S01",
+   "t0": 0.9,
+   "t1": 14.126,
+   "chunks": [
+    {
+     "t0": 0.9,
+     "t1": 3.216,
+     "text": "A lot is happening at Optimum.",
+     "spoken": "A lot is happening at Optimum."
+    },
+    {
+     "t0": 3.536,
+     "t1": 14.126,
+     "text": "New Signal endpoints, more time to become an Alpha Partner, new faces on the team, Round 2's last day, and a Roblox night for Indonesia.",
+     "spoken": "New Signal endpoints, more time to become an Alpha Partner, new faces on the team, the last day of regional battle round two, and a Roblox night for Indonesia."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "t0": 14.776,
+   "t1": 24.329,
+   "chunks": [
+    {
+     "t0": 14.776,
+     "t1": 19.553,
+     "text": "First, Optimum Signal is now live in Washington, D.C. and London.",
+     "spoken": "First, Optimum Signal is now live in Washington, D C, and London."
+    },
+    {
+     "t0": 19.873,
+     "t1": 24.329,
+     "text": "Two new endpoints, for even faster market data in those regions.",
+     "spoken": "Two new endpoints, for even faster market data in those regions."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "t0": 24.979,
+   "t1": 47.13,
+   "chunks": [
+    {
+     "t0": 24.979,
+     "t1": 28.684,
+     "text": "Here's Signal's latency advantage at each endpoint.",
+     "spoken": "Here's Signal's latency advantage at each endpoint."
+    },
+    {
+     "t0": 29.004,
+     "t1": 34.837,
+     "text": "London: 83 ms on Hyperliquid, 109 ms on Robinhood Chain.",
+     "spoken": "London: eighty three milliseconds on Hyperliquid, and one hundred and nine on Robinhood Chain."
+    },
+    {
+     "t0": 35.157,
+     "t1": 40.685,
+     "text": "Washington: 110 ms on Hyperliquid, 49 ms on Robinhood Chain.",
+     "spoken": "Washington: one hundred and ten on Hyperliquid, and forty nine on Robinhood Chain."
+    },
+    {
+     "t0": 41.005,
+     "t1": 47.13,
+     "text": "Tokyo: 90 ms and 37 ms. Columbus, Ohio: 23 ms on Robinhood Chain.",
+     "spoken": "Tokyo: ninety and thirty seven. And Columbus, Ohio: twenty three on Robinhood Chain."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "t0": 47.78,
+   "t1": 60.599,
+   "chunks": [
+    {
+     "t0": 47.78,
+     "t1": 50.124,
+     "text": "Second, the Alpha Partners program.",
+     "spoken": "Second, the Alpha Partners program."
+    },
+    {
+     "t0": 50.444,
+     "t1": 55.543,
+     "text": "Sign up for a Signal plan during Early Access, and you become an Alpha Partner.",
+     "spoken": "Sign up for a Signal plan during Early Access, and you become an Alpha Partner."
+    },
+    {
+     "t0": 55.863,
+     "t1": 60.599,
+     "text": "You lock in today's low prices for 3 more months, plus exclusive perks.",
+     "spoken": "You lock in today's low prices for three more months, plus exclusive perks."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "t0": 61.249,
+   "t1": 76.671,
+   "chunks": [
+    {
+     "t0": 61.249,
+     "t1": 64.681,
+     "text": "Traders asked for more time to test the new endpoints.",
+     "spoken": "Traders asked for more time to test the new endpoints."
+    },
+    {
+     "t0": 65.001,
+     "t1": 71.453,
+     "text": "So Early Access now runs until 29 January, instead of 31 December.",
+     "spoken": "So Early Access now runs until January twenty ninth, instead of December thirty first."
+    },
+    {
+     "t0": 71.773,
+     "t1": 76.671,
+     "text": "Test drive Signal at getoptimum.xyz/traders",
+     "spoken": "Test drive Signal at get optimum dot x y z slash traders."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "t0": 77.321,
+   "t1": 88.608,
+   "chunks": [
+    {
+     "t0": 77.321,
+     "t1": 80.321,
+     "text": "Third, two new faces on the Optimum team.",
+     "spoken": "Third, two new faces on the Optimum team."
+    },
+    {
+     "t0": 80.641,
+     "t1": 83.535,
+     "text": "@quixotic_eth joins as a Product Engineer.",
+     "spoken": "Quixotic joins as a product engineer."
+    },
+    {
+     "t0": 83.855,
+     "t1": 88.608,
+     "text": "And @judy01yang joins @kentlinyy's team, as Optimum's first Chinese-speaking member.",
+     "spoken": "And Judy joins Kent's team, as Optimum's first Chinese speaking member."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "t0": 89.258,
+   "t1": 93.913,
+   "chunks": [
+    {
+     "t0": 89.258,
+     "t1": 93.913,
+     "text": "Judy wants to hear from traders about slow data. Reach out on X.",
+     "spoken": "Judy wants to hear from traders about slow data. Reach out on X."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "t0": 94.563,
+   "t1": 106.028,
+   "chunks": [
+    {
+     "t0": 94.563,
+     "t1": 99.03,
+     "text": "Fourth, Regional Battle Round 2 ends today, 21 December.",
+     "spoken": "Fourth, regional battle round two ends today, December twenty first."
+    },
+    {
+     "t0": 99.35,
+     "t1": 103.447,
+     "text": "The top 5 most active regions win 15 TurboCards.",
+     "spoken": "The top five most active regions win fifteen TurboCards."
+    },
+    {
+     "t0": 103.767,
+     "t1": 106.028,
+     "text": "5, 4, 3, 2 and 1.",
+     "spoken": "Five, four, three, two, and one."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "t0": 106.678,
+   "t1": 120.256,
+   "chunks": [
+    {
+     "t0": 106.678,
+     "t1": 110.913,
+     "text": "Last call: be active in your region, and hold the Observer role.",
+     "spoken": "Last call: be active in your region, and hold the Observer role."
+    },
+    {
+     "t0": 111.233,
+     "t1": 115.026,
+     "text": "Post about the battle, or Optimum, in #community-tweets.",
+     "spoken": "Post about the battle, or Optimum, in community tweets."
+    },
+    {
+     "t0": 115.346,
+     "t1": 120.256,
+     "text": "And tag #optimumregionalbattle or #optimumtech.",
+     "spoken": "And tag hashtag optimum regional battle, or hashtag optimum tech."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "t0": 120.906,
+   "t1": 133.309,
+   "chunks": [
+    {
+     "t0": 120.906,
+     "t1": 125.382,
+     "text": "Fifth, for Indonesia: Event #37 is a Roblox night.",
+     "spoken": "Fifth, for Indonesia: event thirty seven is a Roblox night."
+    },
+    {
+     "t0": 125.702,
+     "t1": 133.309,
+     "text": "Join us this Wednesday, 23 December, at 20:00 WIB, on the Optimum Discord.",
+     "spoken": "Join us this Wednesday, December twenty third, at eight P M Western Indonesia Time, on the Optimum Discord."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "t0": 133.959,
+   "t1": 146.89,
+   "chunks": [
+    {
+     "t0": 133.959,
+     "t1": 138.373,
+     "text": "We'll play Lempar Bom, a pass-the-bomb game, across 18 rounds.",
+     "spoken": "We'll play Lempar Bom, a pass the bomb game, across eighteen rounds."
+    },
+    {
+     "t0": 138.693,
+     "t1": 142.32,
+     "text": "Pass the bomb, and don't be holding it when time runs out.",
+     "spoken": "Pass the bomb, and don't be holding it when time runs out."
+    },
+    {
+     "t0": 142.64,
+     "t1": 146.89,
+     "text": "There's also a secret second map, with rules revealed on the night.",
+     "spoken": "There's also a secret second map, with rules revealed on the night."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "t0": 147.54,
+   "t1": 154.579,
+   "chunks": [
+    {
+     "t0": 147.54,
+     "t1": 151.192,
+     "text": "3 PFPs will be raffled among the players.",
+     "spoken": "Three P F Ps will be raffled among the players."
+    },
+    {
+     "t0": 151.512,
+     "t1": 154.579,
+     "text": "Bring your friends, and your fastest reflexes.",
+     "spoken": "Bring your friends, and your fastest reflexes."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "t0": 155.229,
+   "t1": 162.806,
+   "chunks": [
+    {
+     "t0": 155.229,
+     "t1": 160.84,
+     "text": "Faster data, more time to join, new teammates, and one last push for your region.",
+     "spoken": "Faster data, more time to join, new teammates, and one last push for your region."
+    },
+    {
+     "t0": 161.16,
+     "t1": 162.806,
+     "text": "See you on Wednesday.",
+     "spoken": "See you on Wednesday."
+    }
+   ]
+  }
+ ]
+}

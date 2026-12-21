@@ -1,0 +1,21 @@
+# key words shown in yellow: sentence id, word, which occurrence (default 1)
+S01 cegukan
+S02 diafragma
+S03 turun
+S04 tersentak
+S05 tersedot
+S06 pita
+S06 suara
+S07 hik
+S08 kenapa
+S09 lambungnya
+S09 udara
+S10 menekan
+S11 rahim
+S11 sembilan
+S12 otak
+S13 sendawakan
+S13 jeda
+S14 mitos
+S15 dokter
+S16 hik

@@ -1,0 +1,26 @@
+# Only source is versioned: code, scripts, docs, configs and timing data.
+# Renders, frames, audio, models, archives, QA output and third-party media stay local.
+jobs/**
+!jobs/**/
+!jobs/**/*.py
+!jobs/**/*.sh
+!jobs/**/*.md
+!jobs/**/*.json
+!jobs/**/*.txt
+!jobs/**/*.env
+# build / run output, even when it is text
+jobs/**/__pycache__/
+jobs/**/qa/
+jobs/**/logs/
+jobs/**/st/
+jobs/**/frames*/
+jobs/**/voices/
+jobs/**/segs.txt
+jobs/**/logs_*.txt
+jobs/**/assets/
+jobs/optimum/brand/
+jobs/optimum/ref/
+*.pyc
+.env
+.env.*
+!jobs/**/job.env
